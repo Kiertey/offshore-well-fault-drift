@@ -22,7 +22,16 @@ Does a machine learning fault detector still work on an offshore oil well that i
 
 ## Installation
 
-Python 3.11 or newer is needed.
+Python 3.11 or newer is needed. First get the program with Git:
+
+```
+git clone https://github.com/Kiertey/offshore-well-fault-drift.git
+cd offshore-well-fault-drift
+```
+
+Without Git, choose **Code > Download ZIP** on the GitHub page, unzip the file and open a terminal in the unzipped folder.
+
+Then install the packages:
 
 ```
 python -m venv .venv
