@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>found_by_event</title>
+    <style>
+      html, body {
+        box-sizing: border-box;
+        display: flow-root;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+<script src="https://cdn.bokeh.org/bokeh/release/bokeh-3.10.2.min.js"></script>
+<script>
+Bokeh.set_log_level("info");
+</script>
+  </head>
+  <body>
+    <div id="e77ebe42-6230-4685-a85c-a0ef2c6075a1" data-root-id="p1080" style="display: contents;"></div>
+  
+    <script type="application/json" id="aaa076b9-4c8f-4052-a90b-cbae7273cfb5">
+      {"9d439d74-b5d7-47df-9eff-93be22d8731f":{"version":"3.10.2","title":"Bokeh Application","config":{"type":"object","name":"DocumentConfig","id":"p1260","attributes":{"notifications":{"type":"object","name":"Notifications","id":"p1261"}}},"roots":[{"type":"object","name":"Figure","id":"p1080","attributes":{"width":860,"height":400,"x_range":{"type":"object","name":"Range1d","id":"p1090","attributes":{"end":1.03}},"y_range":{"type":"object","name":"FactorRange","id":"p1079","attributes":{"factors":["Rapid productivity loss (2 wells)","Hydrate in service line (3 wells)","Scaling in choke (6 wells)","Quick restriction in choke (2 wells)","Abrupt rise of water (1 well)","Flow instability (4 wells)","Safety valve closes by itself (4 wells)","Hydrate in production line (9 wells)","Severe slugging (2 wells)"]}},"x_scale":{"type":"object","name":"LinearScale","id":"p1091"},"y_scale":{"type":"object","name":"CategoricalScale","id":"p1092"},"title":{"type":"object","name":"Title","id":"p1083","attributes":{"text":"Faults found on new wells, by type","text_color":"#191919","text_font_size":"14px"}},"outline_line_color":null,"renderers":[{"type":"object","name":"GlyphRenderer","id":"p1118","attributes":{"data_source":{"type":"object","name":"ColumnDataSource","id":"p1076","attributes":{"selected":{"type":"object","name":"Selection","id":"p1077","attributes":{"indices":[],"line_indices":[]}},"selection_policy":{"type":"object","name":"UnionRenderers","id":"p1078"},"data":{"type":"map","entries":[["index",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NhYGDgAGI2IGYFYhBgBmJGIGYHYiYgBgAvEsxOJAAAAA=="},"shape":[9],"dtype":"int32","order":"little"}],["event",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/w3Dhw0AAAjDsLLh/4eJJZek47BpTDqXwQcv81H9JAAAAA=="},"shape":[9],"dtype":"int32","order":"little"}],["first_version",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NgAIEP9jOKNKcDkX3O25i3FSXX7YUEQeCi/ayZIPDS3r9Q49zqv8/sjUFg8xv7w8mXZx1f/sr+Yd2Ciw4rHtgDACwIgdVIAAAA"},"shape":[9],"dtype":"float64","order":"little"}],["improved",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/7vRpHujSfeBveAk/82ydQ/tLZ/NYy9remrPAAYv7GfNBIGX9kHPGjWf+76yTwOBZ6/tWz4VvQ3gfG//JKZK+XfPe3sAdCy+2UgAAAA="},"shape":[9],"dtype":"float64","order":"little"}],["wells",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NiYGBgBmI2IGYCYkYgZoFiTqgYAF5IqIkkAAAA"},"shape":[9],"dtype":"int32","order":"little"}],["name",{"type":"ndarray","array":["Rapid productivity loss (2 wells)","Hydrate in service line (3 wells)","Scaling in choke (6 wells)","Quick restriction in choke (2 wells)","Abrupt rise of water (1 well)","Flow instability (4 wells)","Safety valve closes by itself (4 wells)","Hydrate in production line (9 wells)","Severe slugging (2 wells)"],"shape":[9],"dtype":"object","order":"little"}]]}}},"view":{"type":"object","name":"CDSView","id":"p1119","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1120"}}},"glyph":{"type":"object","name":"Segment","id":"p1115","attributes":{"x0":{"type":"field","field":"first_version"},"y0":{"type":"field","field":"name"},"x1":{"type":"field","field":"improved"},"y1":{"type":"field","field":"name"},"line_color":{"type":"value","value":"#e4e4e4"},"line_width":{"type":"value","value":3}}},"nonselection_glyph":{"type":"object","name":"Segment","id":"p1116","attributes":{"x0":{"type":"field","field":"first_version"},"y0":{"type":"field","field":"name"},"x1":{"type":"field","field":"improved"},"y1":{"type":"field","field":"name"},"line_color":{"type":"value","value":"#e4e4e4"},"line_alpha":{"type":"value","value":0.1},"line_width":{"type":"value","value":3}}},"muted_glyph":{"type":"object","name":"Segment","id":"p1117","attributes":{"x0":{"type":"field","field":"first_version"},"y0":{"type":"field","field":"name"},"x1":{"type":"field","field":"improved"},"y1":{"type":"field","field":"name"},"line_color":{"type":"value","value":"#e4e4e4"},"line_alpha":{"type":"value","value":0.2},"line_width":{"type":"value","value":3}}}}},{"type":"object","name":"GlyphRenderer","id":"p1124","attributes":{"data_source":{"id":"p1076"},"view":{"type":"object","name":"CDSView","id":"p1125","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1126"}}},"glyph":{"type":"object","name":"Scatter","id":"p1121","attributes":{"x":{"type":"field","field":"first_version"},"y":{"type":"field","field":"name"},"size":{"type":"value","value":11},"line_color":{"type":"value","value":"#f47230"},"fill_color":{"type":"value","value":"#f47230"},"hatch_color":{"type":"value","value":"#f47230"}}},"nonselection_glyph":{"type":"object","name":"Scatter","id":"p1122","attributes":{"x":{"type":"field","field":"first_version"},"y":{"type":"field","field":"name"},"size":{"type":"value","value":11},"line_color":{"type":"value","value":"#f47230"},"line_alpha":{"type":"value","value":0.1},"fill_color":{"type":"value","value":"#f47230"},"fill_alpha":{"type":"value","value":0.1},"hatch_color":{"type":"value","value":"#f47230"},"hatch_alpha":{"type":"value","value":0.1}}},"muted_glyph":{"type":"object","name":"Scatter","id":"p1123","attributes":{"x":{"type":"field","field":"first_version"},"y":{"type":"field","field":"name"},"size":{"type":"value","value":11},"line_color":{"type":"value","value":"#f47230"},"line_alpha":{"type":"value","value":0.2},"fill_color":{"type":"value","value":"#f47230"},"fill_alpha":{"type":"value","value":0.2},"hatch_color":{"type":"value","value":"#f47230"},"hatch_alpha":{"type":"value","value":0.2}}}}},{"type":"object","name":"GlyphRenderer","id":"p1132","attributes":{"data_source":{"id":"p1076"},"view":{"type":"object","name":"CDSView","id":"p1133","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1134"}}},"glyph":{"type":"object","name":"Scatter","id":"p1129","attributes":{"x":{"type":"field","field":"improved"},"y":{"type":"field","field":"name"},"size":{"type":"value","value":11},"line_color":{"type":"value","value":"#257de0"},"fill_color":{"type":"value","value":"#257de0"},"hatch_color":{"type":"value","value":"#257de0"}}},"nonselection_glyph":{"type":"object","name":"Scatter","id":"p1130","attributes":{"x":{"type":"field","field":"improved"},"y":{"type":"field","field":"name"},"size":{"type":"value","value":11},"line_color":{"type":"value","value":"#257de0"},"line_alpha":{"type":"value","value":0.1},"fill_color":{"type":"value","value":"#257de0"},"fill_alpha":{"type":"value","value":0.1},"hatch_color":{"type":"value","value":"#257de0"},"hatch_alpha":{"type":"value","value":0.1}}},"muted_glyph":{"type":"object","name":"Scatter","id":"p1131","attributes":{"x":{"type":"field","field":"improved"},"y":{"type":"field","field":"name"},"size":{"type":"value","value":11},"line_color":{"type":"value","value":"#257de0"},"line_alpha":{"type":"value","value":0.2},"fill_color":{"type":"value","value":"#257de0"},"fill_alpha":{"type":"value","value":0.2},"hatch_color":{"type":"value","value":"#257de0"},"hatch_alpha":{"type":"value","value":0.2}}}}}],"toolbar":{"type":"object","name":"Toolbar","id":"p1089","attributes":{"tools":[{"type":"object","name":"PanTool","id":"p1103"},{"type":"object","name":"WheelZoomTool","id":"p1104","attributes":{"renderers":"auto"}},{"type":"object","name":"BoxZoomTool","id":"p1105","attributes":{"dimensions":"both","overlay":{"type":"object","name":"BoxAnnotation","id":"p1106","attributes":{"syncable":false,"line_color":"black","line_alpha":1.0,"line_width":2,"line_dash":[4,4],"fill_color":"lightgrey","fill_alpha":0.5,"level":"overlay","visible":false,"left":{"type":"number","value":"nan"},"right":{"type":"number","value":"nan"},"top":{"type":"number","value":"nan"},"bottom":{"type":"number","value":"nan"},"left_units":"canvas","right_units":"canvas","top_units":"canvas","bottom_units":"canvas","handles":{"type":"object","name":"BoxInteractionHandles","id":"p1112","attributes":{"all":{"type":"object","name":"AreaVisuals","id":"p1111","attributes":{"fill_color":"white","hover_fill_color":"lightgray"}}}}}}}},{"type":"object","name":"ResetTool","id":"p1113"},{"type":"object","name":"SaveTool","id":"p1114"},{"type":"object","name":"HoverTool","id":"p1136","attributes":{"renderers":"auto","tooltips":[["Fault","@name"],["First version","@first_version{0%}"],["Improved","@improved{0%}"]],"sort_by":null}}],"logo":null,"autohide":true,"active_scroll":null}},"left":[{"type":"object","name":"CategoricalAxis","id":"p1098","attributes":{"ticker":{"type":"object","name":"CategoricalTicker","id":"p1099"},"formatter":{"type":"object","name":"CategoricalTickFormatter","id":"p1100"},"axis_label_text_color":"#666666","axis_label_text_font_style":"normal","major_label_policy":{"type":"object","name":"AllLabels","id":"p1101"},"major_label_text_color":"#191919","major_label_text_font_size":"12px","axis_line_color":"#e4e4e4","major_tick_line_color":"#e4e4e4","minor_tick_line_color":null}}],"above":[{"type":"object","name":"Legend","id":"p1127","attributes":{"orientation":"horizontal","border_line_color":null,"label_text_color":"#191919","items":[{"type":"object","name":"LegendItem","id":"p1128","attributes":{"label":{"type":"value","value":"First version"},"renderers":[{"id":"p1124"}]}},{"type":"object","name":"LegendItem","id":"p1135","attributes":{"label":{"type":"value","value":"Improved"},"renderers":[{"id":"p1132"}]}}]}}],"below":[{"type":"object","name":"LinearAxis","id":"p1093","attributes":{"ticker":{"type":"object","name":"BasicTicker","id":"p1094","attributes":{"mantissas":[1,2,5]}},"formatter":{"type":"object","name":"NumeralTickFormatter","id":"p1137","attributes":{"format":"0%"}},"axis_label":"Share of fault windows found","axis_label_text_color":"#666666","axis_label_text_font_style":"normal","major_label_policy":{"type":"object","name":"AllLabels","id":"p1096"},"major_label_text_color":"#666666","major_label_text_font_size":"12px","axis_line_color":"#e4e4e4","major_tick_line_color":"#e4e4e4","minor_tick_line_color":null}}],"center":[{"type":"object","name":"Grid","id":"p1097","attributes":{"axis":{"id":"p1093"},"grid_line_color":"#e4e4e4"}},{"type":"object","name":"Grid","id":"p1102","attributes":{"dimension":1,"axis":{"id":"p1098"},"grid_line_color":null}}]}}]}}
+    </script>
+    <script>
+      (function() {
+        const fn = function() {
+          Bokeh.safely(function() {
+            (function(root) {
+              function embed_document(root) {
+              const docs_json = document.getElementById('aaa076b9-4c8f-4052-a90b-cbae7273cfb5').textContent;
+              const render_items = [{"docid":"9d439d74-b5d7-47df-9eff-93be22d8731f","roots":{"p1080":"e77ebe42-6230-4685-a85c-a0ef2c6075a1"},"root_ids":["p1080"]}];
+              root.Bokeh.embed.embed_items(docs_json, render_items);
+              }
+              if (root.Bokeh !== undefined) {
+                embed_document(root);
+              } else {
+                let attempts = 0;
+                const timer = setInterval(function(root) {
+                  if (root.Bokeh !== undefined) {
+                    clearInterval(timer);
+                    embed_document(root);
+                  } else {
+                    attempts++;
+                    if (attempts > 100) {
+                      clearInterval(timer);
+                      console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                    }
+                  }
+                }, 10, root)
+              }
+            })(window);
+          });
+        };
+        if (document.readyState != "loading") fn();
+        else document.addEventListener("DOMContentLoaded", fn);
+      })();
+    </script>
+  </body>
+</html>

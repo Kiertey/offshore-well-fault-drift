@@ -1,0 +1,11 @@
+test_group,method,own_limit,score_on_training_wells,score_on_test_wells
+1,recent past + simulated and own normal + simulated,1,0.860420164632482,0.8392888048924085
+2,recent past + simulated and own normal,1,0.831531452319659,0.8392888048924085
+3,recent past + simulated and own normal + simulated,1,0.813373754179562,0.8392888048924085
+4,recent past + simulated and own normal,1,0.8646703381182057,0.8392888048924085
+5,recent past + simulated and own normal + simulated,1,0.8200322490519711,0.8392888048924085
+6,recent past + simulated and own normal + simulated,1,0.8091076740875967,0.8392888048924085
+7,recent past + simulated and own normal + simulated,1,0.8119340699493713,0.8392888048924085
+8,recent past + simulated and own normal,1,0.8241490182386821,0.8392888048924085
+9,recent past + simulated and own normal + simulated,1,0.8386518399940566,0.8392888048924085
+10,recent past and own normal,1,0.8244565471953561,0.8392888048924085
