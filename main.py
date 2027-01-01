@@ -3,6 +3,7 @@
 Usage:
     python main.py             all tests, about ten minutes on four processor cores
     python main.py --quick     without the separate choice of the method, about half the time
+    python main.py --models    only compare the trees with other models, about 20 minutes
     python main.py --show      print the saved results without running the tests again
 """
 
@@ -26,6 +27,7 @@ from well_monitor.detectors import (BASIC_LIMIT, CombinedDetector, FirstVersion,
 from well_monitor.evaluation import (Evaluator, KnownWellsByRecording, KnownWellsMixed, NewWells, measures,
                                      range_by_wells, rates)
 from well_monitor.exceptions import WellMonitorError
+from well_monitor.models import compare_models
 from well_monitor.recordings import RealWells, SimulatedWells
 from well_monitor.selection import fair_choice
 
@@ -149,7 +151,8 @@ def show() -> None:
                         ("ranges", "95 % ranges if other wells had been drawn"),
                         ("false_alarms_by_age", "False alarms by time since learning"),
                         ("learning_again", "Learned once and learned again, same windows"),
-                        ("fair_choice", "Method chosen on the training wells only")):
+                        ("fair_choice", "Method chosen on the training wells only"),
+                        ("models", "New wells, improved version with other models")):
         print(f"\n{title}\n{pd.read_csv(RESULTS_DIR / f'{name}.csv').round(3).to_string(index=False)}")
 
 
@@ -157,6 +160,7 @@ def main() -> int:
     """Run the tests, save everything, and print the tables."""
     parser = argparse.ArgumentParser(description="Test fault detectors on offshore oil wells.")
     parser.add_argument("--quick", action="store_true", help="leave out the separate choice of the method")
+    parser.add_argument("--models", action="store_true", help="only compare the trees with other models")
     parser.add_argument("--show", action="store_true", help="only print the saved results")
     arguments = parser.parse_args()
     database = None
@@ -168,6 +172,12 @@ def main() -> int:
             real, simulated = RealWells(DATA_DIR).windows(), SimulatedWells(DATA_DIR).windows()
             print(f"  {len(real):,} windows of {real['well'].nunique()} real wells, {real['learn'].sum():,} for "
                   f"learning, {real['scored'].sum():,} scored; {len(simulated):,} simulated windows")
+            if arguments.models:
+                print("Comparing the models ...", flush=True)
+                compare_models(real, simulated).to_csv(RESULTS_DIR / "models.csv", index=False)
+                print(f"Finished after {(time.perf_counter() - begin) / 60:.1f} minutes")
+                show()
+                return 0
             database = DatabaseManager(DATABASE_URL, create=True)
             experiment = Experiment(database, real, simulated)
             print("Comparing both versions ...", flush=True)

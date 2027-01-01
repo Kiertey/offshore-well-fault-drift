@@ -19,6 +19,7 @@ Does a machine learning fault detector still work on an offshore oil well that i
 * The detector gets older: false alarms rise from about 2 to 6 % in the first week after learning a well to 47 % after more than a year.
 * The improvements were also added one by one (`results/steps.csv`). Comparing each well with its own recent past brings the largest gain (0.67 to 0.78). A second detector and an own alarm limit for each well raise it to 0.825.
 * Training with the simulated recordings of the dataset completes the improved version (0.83): it misses fewer faults (28 % to 20 %), with more false alarms (7 % to 14 %). All scores are measured on real wells.
+* Other models in the improved version score lower on new wells (`results/models.csv`): gradient boosting 0.81, random forest 0.80, logistic regression 0.75 and a neural network 0.70, compared with 0.83 for the extremely randomised trees. The first two are so close that other wells could change the order.
 
 ## Installation
 
@@ -45,6 +46,7 @@ pip install -r requirements.txt
 ```
 python main.py --show           print the saved results
 python main.py                  run all tests again (about ten minutes on four processor cores)
+python main.py --models         only compare the trees with other models (about 20 minutes)
 python dashboard.py             open the dashboard in the browser
 python -m unittest              run the unit tests
 ```
@@ -64,6 +66,7 @@ well_monitor/
     features.py         description of one-hour windows, learning period
     detectors.py        Detector with FirstVersion, RecentPast, OwnNormal, CombinedDetector
     evaluation.py       TestPlan with NewWells and two tests on known wells, measures, Evaluator
+    models.py           comparison with other models
     selection.py        choice of the method without the test wells
     ageing.py           false alarms by age, learning a well again
     database.py         DatabaseManager (SQLAlchemy, SQLite)
