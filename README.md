@@ -1,6 +1,8 @@
 # Oil Well Fault Detection
 
-Can a machine learning-based fault detection model reliably identify faults in offshore oil wells it has never encountered during training? How does its detection performance evolve over time?This program answers both questions with the public 3W dataset by Petrobras.
+How well does a fault detector generalise to offshore wells that were not part of its training?
+How does its performance change as time passes after it has learned a well?
+This program answers both questions with the public 3W dataset by Petrobras.
 
 ![Dashboard](docs/images/dashboard.png)
 
