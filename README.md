@@ -1,6 +1,6 @@
 # Oil Well Fault Detection
 
-Does a machine learning fault detector still work on an offshore oil well that it has never seen? And how long does it stay accurate? This program answers both questions with the public 3W dataset by Petrobras.
+Can a machine learning-based fault detection model reliably identify faults in offshore oil wells it has never encountered during training? How does its detection performance evolve over time?This program answers both questions with the public 3W dataset by Petrobras.
 
 ![Dashboard](docs/images/dashboard.png)
 
