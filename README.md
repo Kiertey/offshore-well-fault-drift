@@ -90,4 +90,4 @@ results/                database, tables and charts
 
 ## Data and licences
 
-The recordings come from the [3W dataset 2.0.0](https://github.com/petrobras/3W) by Petrobras (CC BY 4.0). `prepare_data.py` reduced them to one value per minute and removed readings above one billion. Please cite: Vaz Vargas, R. E., et al. (2026). *Scientific Data, 13*(1), 949. https://doi.org/10.1038/s41597-026-07225-z
+The recordings come from the [3W dataset 2.0.0](https://github.com/petrobras/3W) by Petrobras (CC BY 4.0). `prepare_data.py` reduced them to one value per minute and removed readings above one billion. Cite: Vaz Vargas, R. E., et al. (2026). *Scientific Data, 13*(1), 949. https://doi.org/10.1038/s41597-026-07225-z
