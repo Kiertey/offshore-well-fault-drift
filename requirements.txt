@@ -1,0 +1,13 @@
+bokeh==3.10.2
+ipykernel==7.4.0
+joblib==1.6.0
+jupyterlab==4.7.0
+linkify-it-py<3
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+panel==1.12.0
+panel-material-ui==0.18.0
+pyarrow==27.0.0
+scikit-learn==1.10.0
+SQLAlchemy==2.1.10
